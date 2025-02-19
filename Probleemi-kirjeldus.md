@@ -1,6 +1,8 @@
 # Probleemi kirjeldus
 
-Linlaste igapäevane liiklus on tihti ummikutesse takerdunud, mis mitte ainult ei pikenda sõiduaegu, vaid suurendab ka õnnetuste ja keskkonnasaaste riski. Traditsioonilised linnafoorid, mis töötavad eelprogrammeeritud ajakava järgi, ei suuda efektiivselt kohanduda muutuvate liiklusoludega, nagu tipptundide liiklus, õnnetused, või erakorralised üritused. Samuti puuduvad paljuski tõhusad meetodid liiklusvoogude analüüsimiseks ja ennustamiseks reaalajas.
+Linlaste igapäevane liiklus on tihti ummikutesse takerdunud, mis mitte ainult ei pikenda sõiduaegu, vaid suurendab ka õnnetuste ja keskkonnasaaste riski. 
+
+Traditsioonilised linnafoorid, mis töötavad eelprogrammeeritud ajakava järgi, ei suuda efektiivselt kohanduda muutuvate liiklusoludega, nagu tipptundide liiklus, õnnetused, või erakorralised üritused. Samuti puuduvad paljuski tõhusad meetodid liiklusvoogude analüüsimiseks ja ennustamiseks reaalajas.
 
 Peamised probleemid:
 
