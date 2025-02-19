@@ -4,3 +4,4 @@ Projekti ülevaade
 - Projekti eesmärk
 - Probleemi kirjeldus
 - Lahenduse kirjeldus
+- Arhitektuur
