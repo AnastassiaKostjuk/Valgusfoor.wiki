@@ -4,9 +4,9 @@ Linlaste igapäevane liiklus on tihti ummikutesse takerdunud, mis mitte ainult e
 
 Peamised probleemid:
 
-Liiklusummikud ja ebaefektiivne liiklusvoogude juhtimine.
-Liiklusfooride paindumatud ajakavad, mis ei arvestata reaalsete liiklusoludega.
-Õnnetused või erakorralised olukorrad, mis põhjustavad liigse ummiku tekkimist.
-Loodus- ja keskkonnamõjud, sealhulgas õhusaaste, mis on põhjustatud ummikute tõttu seisma jäänud sõidukitest.
+* Liiklusummikud ja ebaefektiivne liiklusvoogude juhtimine.
+* Liiklusfooride paindumatud ajakavad, mis ei arvestata reaalsete liiklusoludega.
+* Õnnetused või erakorralised olukorrad, mis põhjustavad liigse ummiku tekkimist.
+* Loodus- ja keskkonnamõjud, sealhulgas õhusaaste, mis on põhjustatud ummikute tõttu seisma jäänud sõidukitest.
 
 ![image](https://github.com/user-attachments/assets/85e6ae00-b893-420c-abe7-b84662b3f52c)
