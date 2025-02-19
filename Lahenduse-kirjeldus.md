@@ -9,7 +9,8 @@ Peamised lahenduse komponendid:
 * Kohandatud häired ja erakorralised olukorrad: Süsteem suudab reageerida erakorralistele olukordadele, nagu õnnetused või erivajadused (nt päästeteenused), et tagada liikumisvabadus vajalikest kohtadest.
 * Kasutajaliides: Liiklusjuhtide jaoks loodud liides, kus saab vaadata liiklusolukordi, fooride olekuid ja ajakavasid, samuti saab muuta fooride ajakavasid ja seada erakorralisi prioriteete.
 * Täpne liiklusandmete kogumine ja analüüs: Kasutatakse reaalajas andureid ja kaameraid, et koguda liiklusandmeid, mis aitavad analüüsida ja optimeerida kogu linnaliiklust. Samuti võimaldab süsteem ajalooliste andmete analüüsi, et teha tulevikus täpsustatud prognoose liiklusvoogude kohta.
-* Lahenduse kasud:
+
+Lahenduse kasud:
 
 * Liiklusvoogude sujuvuse tagamine: Liiklus on sujuvam, kuna valgusfoorid kohanduvad reaalajas muutuvate liiklusvoogudega.
 * Aja ja kütuse kokkuhoid: Vähem ummikuid, mis tähendab kiiremaid liikumisajastusi ja vähem kütusekulu.
