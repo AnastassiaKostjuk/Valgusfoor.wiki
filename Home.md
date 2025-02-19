@@ -2,6 +2,6 @@ Welcome to the Valgusfoor wiki!
 
 Projekti ülevaade
 - [Projekti eesmärk](https://github.com/AnastassiaKostjuk/Valgusfoor/wiki/Projekti-eesm%C3%A4rk)
-- Probleemi kirjeldus
+- [Probleemi kirjeldus](https://github.com/AnastassiaKostjuk/Valgusfoor/wiki/Probleemi-kirjeldus)
 - Lahenduse kirjeldus
 - Arhitektuur
