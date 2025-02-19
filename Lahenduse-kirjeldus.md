@@ -1,6 +1,9 @@
 # Lahenduse kirjeldus
 
-Projekti lahendus on tarkvara, mis suudab juhtida linnaliiklust ja optimeerida valgusfooride ajastust, tuginedes reaalajas liiklusandmetele. Süsteem saab töötada koos liiklusandurite, kaamerate ja teiste riistvaralahendustega, et koguda andmeid liiklusvoogude kohta, ja kasutada neid andmeid fooride juhtimise optimeerimiseks. Süsteem pakub ka kasutajaliidest liiklusjuhile, kus on võimalik jälgida ja hallata erinevaid liiklusmudeleid.
+Projekti lahendus on tarkvara, mis suudab juhtida linnaliiklust ja optimeerida valgusfooride ajastust, tuginedes reaalajas liiklusandmetele. 
+
+Süsteem saab töötada koos liiklusandurite, kaamerate ja teiste riistvaralahendustega, et koguda andmeid liiklusvoogude kohta, ja kasutada neid andmeid fooride juhtimise optimeerimiseks. 
+Süsteem pakub ka kasutajaliidest liiklusjuhile, kus on võimalik jälgida ja hallata erinevaid liiklusmudeleid.
 
 Peamised lahenduse komponendid:
 
