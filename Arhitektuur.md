@@ -7,3 +7,4 @@ Projekti arhitektuur on üles ehitatud modulaarsete ja paindlike süsteemide põ
 * [Frontend](https://github.com/AnastassiaKostjuk/Valgusfoor/wiki/Frontend-(Kasutajaliides))
 * [Backend](https://github.com/AnastassiaKostjuk/Valgusfoor/wiki/Backend-(Serveri%E2%80%90-ja-API%E2%80%90arhitektuur))
 * [Andmebaas](https://github.com/AnastassiaKostjuk/Valgusfoor/wiki/Andmebaas-(Data-Management))
+* [Integratsioon](https://github.com/AnastassiaKostjuk/Valgusfoor/wiki/Riistvaraline-integratsioon-(Sensors,-Cameras,-MQTT))
